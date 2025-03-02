@@ -1,6 +1,8 @@
 import os
 import fontforge
 
+import utils.transport
+import utils.session
 file = sys.argv[1]
 
 font = fontforge.font()
