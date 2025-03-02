@@ -37,4 +37,4 @@ packages/icons*/icons/*
 
 !/**/.gitkeep
 *.tgz
-.env
+config.bat
