@@ -1,17 +1,17 @@
 {
   "name": "test-vue",
   "private": true,
-  "version": "3.30.0",
+  "version": "3.31.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vue-tsc && vite build",
+    "dev": "node init && vite",
+    "build": "node init && vue-tsc && vite build",
     "preview": "vite preview",
     "clean": "rm -rf dist"
   },
   "dependencies": {
     "vue": "^3.4.20",
-    "@tabler/icons-vue": "3.30.0"
+    "@tabler/icons-vue": "3.31.0"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^5.0.4",
